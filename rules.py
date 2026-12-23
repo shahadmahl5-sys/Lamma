@@ -15,4 +15,4 @@ def can_create(people, total_sar):
 def order_status(total_sar):
     if not valid_amount(total_sar):
         raise ValueError("Invalid subtotal")
-    return "ready" if total_sar > 100 else "on_hold"
+    return "ready" if total_sar >= 100 else "on_hold"
