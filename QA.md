@@ -1,12 +1,16 @@
-# Withdrawal regression
+# Withdrawal Regression
 
-Start with food amounts of 60, 40 and 20 SAR and delivery of 12 SAR. Remove the third participant. The food subtotal is now 100 SAR. The first two students each owe 6 SAR for delivery.
+When a participant leaves, the order status depends on the remaining food subtotal.
 
-| Case | Input | Starter | After fix |
-| --- | --- | --- | --- |
-| TC1 | 6 people, 120 SAR | True | True |
-| TC2 | 7 people, 120 SAR | False | False |
-| TC3 | 99 SAR left | on_hold | on_hold |
-| TC4 | 100 SAR left | on_hold | ready |
+| Case | Input | Expected result |
+| --- | --- | --- |
+| TC1 | 6 people, 100 SAR | True |
+| TC2 | 7 people, 100 SAR | False |
+| TC3 | 100 SAR remaining | ready |
+| TC4 | 99 SAR remaining | on_hold |
 
-Run `python test_rules.py` with both the implementation and tests present. To reproduce issue #1, use the version of rules.py immediately before the Fix commit. The strict comparison on line 18 excludes exactly 100 SAR. After the change, both test methods pass all four cases.
+The original bug used > instead of >=, incorrectly placing an order of exactly 100 SAR on hold.
+
+The fix ensures that orders of exactly 100 SAR are ready.
+
+Run the tests using `python -m pytest test_rules.py`.
