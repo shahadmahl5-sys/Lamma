@@ -1,27 +1,19 @@
-import unittest
 from rules import can_create, order_status
 
 LIMIT_CASES = [
-    (6, 120, True),  # TC1
-    (7, 120, False),  # TC2
+    ((6, 100), True),   # TC1
+    ((7, 100), False),  # TC2
 ]
+
 SPECIAL_CASES = [
-    (99, "on_hold"),  # TC3
-    (100, "ready"),  # TC4
+    ((100,), "ready"),   # TC3
+    ((99,), "on_hold"),  # TC4
 ]
 
+def test_limits():
+    for args, expected in LIMIT_CASES:
+        assert can_create(*args) == expected, args
 
-class GroupOrderTests(unittest.TestCase):
-    def test_limit(self):
-        for people, total, expected in LIMIT_CASES:
-            with self.subTest(people=people):
-                self.assertEqual(can_create(people, total), expected)
-
-    def test_special(self):
-        for total, expected in SPECIAL_CASES:
-            with self.subTest(total=total):
-                self.assertEqual(order_status(total), expected)
-
-
-if __name__ == "__main__":
-    unittest.main()
+def test_special():
+    for args, expected in SPECIAL_CASES:
+        assert order_status(*args) == expected, args
