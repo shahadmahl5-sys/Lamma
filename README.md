@@ -1,17 +1,17 @@
-# Lamma
+# Lamaa
 
 ## About
-Lamma is a group ordering system that lets 2 to 6 people order food together, splits delivery costs equally, and holds orders below 100 SAR.
+Lamaa helps students order food together, organize their orders, and share delivery costs during school breaks.
 
 ## How to use it
-1. Create a group order with 2 to 6 people.
-2. Add the items and confirm the total is at least 100 SAR.
-3. Each person pays an equal share of the delivery fee.
+1. Create a group order with 2 to 6 students.
+2. Add the items and check that the total is at least 100 SAR.
+3. Split the delivery fee equally among the students.
 
 ## How to add a change
-1. Create a branch from an issue, for example `tests-sara`.
-2. Commit your change with a clear message, and open a pull request.
-3. A teammate reviews and approves it before merging. Never merge your own pull request.
+1. Create a branch from an issue.
+2. Commit your changes and open a pull request.
+3. Ask a teammate to review, approve, and merge it.
 
 ## Team
 - Shahad Alharbi: Product Owner
