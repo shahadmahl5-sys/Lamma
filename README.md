@@ -1,24 +1,20 @@
-# Lamma
+# Lamaa
 
 ## About
-Lamma helps students check a group food order and divide delivery costs when someone leaves.
+Lamaa helps students order food together, organize their orders, and share delivery costs during school breaks.
 
 ## How to use it
-1. Run `python main.py` with Python 3.9 or newer and enter the group size (2 to 6).
-2. Enter each student's food cost in SAR. If the subtotal reaches 100 SAR, enter the delivery fee.
-3. Read each share. Enter the number of a departing student to recalculate, or press Enter to finish.
-
-For example, enter 3, then 60, 40 and 20, then 12 for delivery. If person 3 leaves, the food subtotal stays eligible at 100 SAR. The remaining students each pay 6 SAR for delivery.
-
-Delivery never counts toward the minimum. If a fee cannot be divided exactly, the first participants each cover one extra halala until the remainder is paid. A group with only one person goes on hold.
+1. Create a group order with 2 to 6 students.
+2. Add the items and check that the total is at least 100 SAR.
+3. Split the delivery fee equally among the students.
 
 ## How to add a change
-1. Open an issue and create a branch with your name from it.
-2. Commit the change, run `python test_rules.py`, and open a pull request using the template.
-3. Ask a teammate to review, approve and merge it after the tests pass.
+1. Create a branch from an issue.
+2. Commit your changes and open a pull request.
+3. Ask a teammate to review, approve, and merge it.
 
 ## Team
-- Shahad Alharbi (@shahadmahl5-sys) is the Product Owner.
-- Sultana Alkhalifah (@Sultanakhalefa-dot) is the Software Developer.
-- Deema Almohaimeed (@Deema9783) is the QA Tester.
-- Lujain Hamdi (@p44jgsdsz9-wq) is the QA Engineer.
+- Shahad Alharbi: Product Owner
+- Sultana Alkhalifah: Software Developer
+- Deema Almohaimeed: QA Tester
+- Lujain Hamdi: QA Engineer
